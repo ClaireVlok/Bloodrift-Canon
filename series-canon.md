@@ -47,7 +47,7 @@ Status key: **LOCKED** = confirmed by the Bible or by Claire. **DECISION NEEDED*
 | Esme Thomas | Human | Married to Rory Taylor; soldier, then commander, then stateswoman | MF, EN, BR |
 | Erik Ryder | Human | Order commander; field camp, not Lunaria hospital; executed in MF | MF, EN (memory) |
 | Rory Taylor | Human | Aurora Taylor; born c. 2071; 24 in EN; born in Compound Seven; parents David and Sara Taylor (executed); brother Kai (died 2087, age 12, born c. 2075); eight years smuggling via the Grey Zone | EN, BR |
-| Anton Castellan | Vampire | 200+ years; daughter Lena died c. 250 years ago, age 17 ("Individual action matters, Father"), when Anton was still human (D-015); a vampire about 250 years; 52 years serving Valois | EN, BR |
+| Anton Castellan | Vampire | About 250 years a vampire (D-027); daughter Lena died c. 250 years ago, age 17 ("Individual action matters, Father"), when Anton was still human (D-015); a vampire about 250 years; 52 years serving Valois | EN, BR |
 | Sebastian Larsen | Vampire | 150+ years; economist and administrator | EN, BR |
 | Octavius Valois | Vampire | Governor of New Eden; captured, not killed, in BR | EN, BR |
 | Viktor Ashford | Vampire | Valois's head of security; seeded in EN Chs 20-25 | EN, BR |
@@ -69,7 +69,7 @@ Status key: **LOCKED** = confirmed by the Bible or by Claire. **DECISION NEEDED*
 | --- | --- |
 | Lunaria | Coalition capital; western lowlands; about 400 km west of New Eden |
 | New Eden | Vampire city; circular; High Spire of 50 storeys, throne room on floor 48; about 42,000 humans and 3,000 vampires |
-| New Eden compounds | Six active: Two, Four, Five, Six, Seven, Eight. Seven (7,200), Four (8,500), Eight (6,800); Two, Five and Six about 6,500 each |
+| New Eden compounds | Seven (D-027; Ch 1). Active compounds named in the text: Two, Four, Five, Six, Seven, Eight. Seven (7,200), Four (8,500), Eight (6,800); Two, Five and Six about 6,500 each |
 | Ironholm | Sovereignty stronghold; Valois's base in exile |
 | Jagged Peaks | North-to-south ridge between coalition lands (west) and vampire territory (east) |
 | Grey Zone | Contested buffer between the Peaks and New Eden; smuggling routes |
