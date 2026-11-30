@@ -8,7 +8,7 @@ None. The XBK note below was decided on 30 November 2026 (D-029, item 9); the pa
 
 ## Confirmed Decisions (30 November 2026, Blood Reckoning Audit)
 
-- **D-029 BR audit decisions (30 November 2026):** decided by Claire on the findings in Eternal-Night-Revision `reports/br-audit-findings.md` (BR-001 to BR-056). BR is not yet edited; apply when BR chapter files exist.
+- **D-029 BR audit decisions (30 November 2026):** decided by Claire on the findings in Eternal-Night-Revision `reports/br-audit-findings.md` (BR-001 to BR-056). BR is not yet edited. The chapter files are in Blood-Reckoning-Revision (imported 30 November 2026, text identical to br_complete.docx, so the audit's paragraph numbers apply).
   1. **Tribunal (BR-001):** in BR Ch 37 Valois is under indictment from EN Ch 34, not sentenced; BR Ch 40 is the full trial on both the occupation indictment and the post-liberation charges, for Valois and for Viktor. "Consecutive" and "existing sentence" go.
   2. **Prologue (BR-020):** the BR Prologue opens at the alert; the First Howl celebration already told in the EN Epilogue is cut, and Naomi's briefing follows the alert.
   3. **Memorial wall (BR-014):** 1,012 names before the siege; 247 siege dead (Ch 12's 256 changes); 1,259 afterwards.
