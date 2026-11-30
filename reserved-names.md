@@ -62,20 +62,36 @@ Never use these again, for anyone.
 | David Okonkwo, David Park, David Thornton (EN) | Samuel Okonkwo, Owen Park, Gareth Thornton (EN) |
 | Derek Osmond, Elias Markov (EN) | Lyndon Blake, Eli Carver (EN) |
 | Sandra Martinez, "Ashford" (Nighthaven ruler) (EN) | Mario Cruz, Lucien Devereux (EN) |
+| Dr Elena Sato (Bible) | Dr Nina Kessler (BR) |
+| "Elena" for Adriana Morozov and Tatiana Voronova (BR) | Adriana, Tatiana (BR) |
+| Governor Elara Morrison (BR) | Governor Patricia Morrison (BR) |
+| Sarah Chen (BR Ch 2) | Ruth Adeyemi (BR) |
+| David Park (BR Chs 23, 27) | Graham Ferrand (BR) |
+| Marina Bennett (BR Ch 23) | Celia Dunmore (BR) |
+| Thomas Walker (BR Ch 5) | Oscar Walker (BR) |
+| Thomas Rivera (BR Ch 16) | Joel Kettering (BR) |
+| Thomas Blackwood (BR Ch 17 chronicler) | Bram Holloway (BR) |
+| Thomas of York (BR Ch 21 chronicler) | Aldric of the northern holds (BR) |
+| Maria Cortez (BR Ch 4) | Ines Cortez (BR) |
+| Dario, Maria, Robbie and Lucy Tanaka (BR Ch 12) | Dario, Rosa, Robbie and Lucy Haldane (BR) |
+| Nina Volkov (BR) | Nina Kessler (BR) |
+| Private Daniel Jones (BR Ch 10) | Private Aaron Jones (BR) |
+| Astrid (BR Ch 21 pack leader) | Sigrun (BR) |
+| Vance (BR Ch 4 flashback) | Removed with the flashback (D-029); any surviving reference uses Commander Salvador |
 
 ## Reserved First Names
 
 | Name | Reserved for |
 | --- | --- |
 | Marcus | Marcus Bauer, Marcus Venn |
-| Elena | Elena Greaves (EN), Dr Elena Sato (BR) |
+| Elena | Elena Greaves (EN) only; Dr Elena Sato retired (D-029) |
 | Lena | Lena Castellan (Lena Moreno in MF renamed to Rose De Castro, D-010) |
 | David, Sara, Kai | The Taylor family (Kai Junior is named after Kai, and the text must say so) |
 | Yuki | Dr Yuki Tanaka |
 
 ## Reserved Surnames
 
-Ashford, Morrison, Sato, Greaves, Castellan, Larsen, Valois, Briggs, Bauer, Venn, Keahi, Volkov, Tanaka, Taylor, Thomas, Armstrong, Moreno, Barrett, Peters, Finch, Thurbon, Lotz, Stanley, Yamamoto, Zhao, De Castro, Salvador, Rourke, Marchetti, Bernard.
+Ashford, Morrison, Greaves, Castellan, Larsen, Valois, Briggs, Bauer, Venn, Keahi, Volkov, Tanaka, Taylor, Thomas, Armstrong, Moreno, Barrett, Peters, Finch, Thurbon, Lotz, Stanley, Yamamoto, Zhao, De Castro, Salvador, Rourke, Marchetti, Bernard, Kessler, Haldane, Adeyemi, Ferrand, Dunmore, Kettering, Holloway, Cortez, Walker.
 
 ## Clashes Still Open
 

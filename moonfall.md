@@ -39,7 +39,7 @@ Status key: **LOCKED** = confirmed by the Bible or by Claire. **DECISION NEEDED*
 | Esme Thomas | Age in 2090 | 21 | PROPOSED (Ch 13) |
 | Esme Thomas | Years of service | 4 (joined at 17) | PROPOSED |
 | Naomi Peters | Age; service | 37; 21 years (joined at 16); Ryder's second for 8 years | LOCKED (Ch 8) |
-| Finn Barrett | Born | c. 2054 (42 in 2096) | LOCKED (Bible 5, 8) |
+| Finn Barrett | Born | c. 2056 (42 in BR, 2098; hybrid c. 2099 at 43); Moonfall states no age | LOCKED (Claire, D-029; supersedes Bible c. 2054) |
 | Finn Barrett | Career | Physician-researcher; joined after 2085; wrote the taxonomy in 2087 | PROPOSED |
 | Finn Barrett | Hand tremor | From the barrier demolition (Ch 46) | LOCKED (Bible 5) - not yet on the page |
 | Elder Tobias Finch | Death | Ch 48 | LOCKED (manuscript) |
