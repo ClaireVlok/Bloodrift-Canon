@@ -32,7 +32,7 @@ Status key: **LOCKED** = confirmed by the Bible or by Claire. **DECISION NEEDED*
 | Ayla Moreno | Years alone | 10 (since 2080, aged 14) | LOCKED (follows D-001) |
 | Ayla Moreno | First shift | Age 12 | LOCKED (follows D-001) |
 | Ayla Moreno | Father | Alec Moreno | LOCKED (Bible 9) |
-| Ayla Moreno | Mother | Not Elena (new name needed) | DECISION NEEDED |
+| Ayla Moreno | Mother | Liliana Moreno | LOCKED (Claire, D-010) |
 | Ayla Moreno | Brother | Daniel, four years older | LOCKED (Ch 4) |
 | Erik Ryder | Born | 2029 (61 in 2090) | LOCKED (Ch 1) |
 | Erik Ryder | Joined the Order | Age 16 (2045); 45 years' service | PROPOSED |

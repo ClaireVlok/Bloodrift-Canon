@@ -81,6 +81,19 @@ Never use these again, for anyone.
 | Corporal James Chen (BR Ch 10) | Corporal Hugo Pryce (BR) |
 | Private Marcus Bennett (BR Ch 12) | Private Elliot Reid (BR) |
 | Lieutenant Sarah Park (BR Chs 32, 34) | Lieutenant Imogen Lindqvist (BR) |
+| Catherine Hayes (BR Chs 27-29) | Dr Catherine Lowell (BR) |
+| Amara Osei (BR Ch 39) | Dr Amara Calder (BR) |
+| Marcus Osei (EN) | Marcus Bauer (EN) |
+| Marcus Benson (BR Ch 10) | Felix Benson (BR) |
+| Sarah Ashanti (BR Ch 10) | Nora Ashanti (BR) |
+| Daniel Thompson (BR Ch 31) | Theo Thompson (BR) |
+| Rachel Brennan (BR Ch 31) | Hannah Brennan (BR) |
+| James Whitmore (BR Chs 31, 35) | Harlan Whitmore (BR) |
+| Patricia Okafor (EN Chs 29, 31, 36) | Edith Okafor (EN) |
+| Robert Vickers (EN Ch 34) | Gideon Vickers (EN) |
+| Sofia Mason (BR Chs 7, 10) | Sofia Ferris (BR) |
+| Maria Solis (EN Ch 35) | Vera Solis (EN) |
+| Reyes, Reeves (MF Ch 1 recruit) | Hollis (MF) |
 
 ## Reserved First Names
 
@@ -94,10 +107,8 @@ Never use these again, for anyone.
 
 ## Reserved Surnames
 
-Ashford, Morrison, Greaves, Castellan, Larsen, Valois, Briggs, Bauer, Venn, Keahi, Volkov, Tanaka, Taylor, Thomas, Armstrong, Moreno, Barrett, Peters, Finch, Thurbon, Lotz, Stanley, Yamamoto, Zhao, De Castro, Salvador, Rourke, Marchetti, Bernard, Kessler, Haldane, Adeyemi, Ferrand, Dunmore, Kettering, Holloway, Cortez, Walker, Pryce, Reid, Lindqvist.
+Ashford, Morrison, Greaves, Castellan, Larsen, Valois, Briggs, Bauer, Venn, Keahi, Volkov, Tanaka, Taylor, Thomas, Armstrong, Moreno, Barrett, Peters, Finch, Thurbon, Lotz, Stanley, Yamamoto, Zhao, De Castro, Salvador, Rourke, Marchetti, Bernard, Kessler, Haldane, Adeyemi, Ferrand, Dunmore, Kettering, Holloway, Cortez, Walker, Pryce, Reid, Lindqvist, Lowell, Calder, Benson, Ashanti, Thompson, Brennan, Whitmore, Okafor, Vickers, Ferris, Solis, Hollis.
 
 ## Clashes Still Open
 
-- The Ch 40 student "Elena": no longer a clash once Ayla's mother becomes Liliana Moreno (D-010) — the student keeps "Elena."
-
-None outstanding.
+None outstanding. (The Ch 40 student "Elena" stopped being a clash once Ayla's mother became Liliana Moreno, D-010.)
