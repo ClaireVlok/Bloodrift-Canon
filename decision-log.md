@@ -6,6 +6,16 @@ Every canon decision, newest first. When Claire decides something, record it her
 
 None. The XBK note below was decided on 30 November 2026 (D-029, item 9); the passages are still to be drafted for Claire's approval.
 
+## Confirmed Decisions (1 December 2026, Blood Reckoning Routine Pass)
+
+- **D-030 BR routine pass decisions (1 December 2026):** decided by Claire while applying D-029 in Blood-Reckoning-Revision.
+  1. **Hybrid viability in BR (BR-022):** 87 per cent is BR's current, post-integration rate (Chs 15, 20-23, 26-28); 60 per cent is the historical rate. This agrees with the locked canon (60% success, 40% failure) as the baseline. Ch 20 needed no change.
+  2. **Name collisions found after the audit:** Corporal James Chen (Ch 10) becomes Hugo Pryce; Private Marcus Bennett (Ch 12) becomes Elliot Reid; Lieutenant Sarah Park (Chs 32, 34) becomes Imogen Lindqvist. Recorded in `reserved-names.md`.
+  3. **Ch 17 place wording:** "across Europe and Asia" becomes "across the known territories" (extends D-029, item 12).
+  4. **Nighthaven integration (D-029, item 8):** "two years" confirmed.
+  5. **Fighter split applied (D-029, item 13):** New Eden 2,500, Wolfhaven 1,500, Nighthaven 1,000. Ch 7's odds reworded so Nighthaven still falls (1,000 attackers against about 800 defenders, no fortified centre). The Haldane family has two children; Pete is cut.
+  6. **BR formatting (Stage 1):** matches EN. Curly quotes and apostrophes; "per cent", "towards", "Dr"; no dashes; time and place headers in italics (not bold italic); `***` section breaks.
+
 ## Confirmed Decisions (30 November 2026, Blood Reckoning Audit)
 
 - **D-029 BR audit decisions (30 November 2026):** decided by Claire on the findings in Eternal-Night-Revision `reports/br-audit-findings.md` (BR-001 to BR-056). BR is not yet edited. The chapter files are in Blood-Reckoning-Revision (imported 30 November 2026, text identical to br_complete.docx, so the audit's paragraph numbers apply).

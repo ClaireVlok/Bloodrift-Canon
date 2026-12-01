@@ -78,6 +78,9 @@ Never use these again, for anyone.
 | Private Daniel Jones (BR Ch 10) | Private Aaron Jones (BR) |
 | Astrid (BR Ch 21 pack leader) | Sigrun (BR) |
 | Vance (BR Ch 4 flashback) | Removed with the flashback (D-029); any surviving reference uses Commander Salvador |
+| Corporal James Chen (BR Ch 10) | Corporal Hugo Pryce (BR) |
+| Private Marcus Bennett (BR Ch 12) | Private Elliot Reid (BR) |
+| Lieutenant Sarah Park (BR Chs 32, 34) | Lieutenant Imogen Lindqvist (BR) |
 
 ## Reserved First Names
 
@@ -91,7 +94,7 @@ Never use these again, for anyone.
 
 ## Reserved Surnames
 
-Ashford, Morrison, Greaves, Castellan, Larsen, Valois, Briggs, Bauer, Venn, Keahi, Volkov, Tanaka, Taylor, Thomas, Armstrong, Moreno, Barrett, Peters, Finch, Thurbon, Lotz, Stanley, Yamamoto, Zhao, De Castro, Salvador, Rourke, Marchetti, Bernard, Kessler, Haldane, Adeyemi, Ferrand, Dunmore, Kettering, Holloway, Cortez, Walker.
+Ashford, Morrison, Greaves, Castellan, Larsen, Valois, Briggs, Bauer, Venn, Keahi, Volkov, Tanaka, Taylor, Thomas, Armstrong, Moreno, Barrett, Peters, Finch, Thurbon, Lotz, Stanley, Yamamoto, Zhao, De Castro, Salvador, Rourke, Marchetti, Bernard, Kessler, Haldane, Adeyemi, Ferrand, Dunmore, Kettering, Holloway, Cortez, Walker, Pryce, Reid, Lindqvist.
 
 ## Clashes Still Open
 
