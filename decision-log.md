@@ -12,7 +12,12 @@ None. The XBK note below was decided on 30 November 2026 (D-029, item 9); the pa
   1. **Spelling:** "while" (never "whilst"); "learned" and "leaned" (never "learnt" or "leant"); "alright" (never "all right"); "okay" (never "OK" or "ok").
   2. **Coalition:** capitalised when it is the title or short form of the Coalition of Integrated Territories (D-028). Lowercase uses that mean something else (for example Moonfall's 2090 coalition) need a context check before any change.
   3. **Register:** all three books use an informal register where appropriate. Moonfall's more formal register is not intended. Measured contracted share: narration MF 8%, EN 78%, BR 96%; dialogue MF 61%, EN 96%, BR 96%.
-  4. **Still open:** how to apply the Moonfall register change, which characters stay formal, colons and semicolons, the ellipsis form, BR "Hour N" headers, and naming the Sovereignty in EN.
+  4. **Applying the register change:** pilot two Moonfall chapters, Claire reviews the voice, then the rest in batches. Authority figures and people in power may stay formal in dialogue; decided by ear.
+  5. **Punctuation:** follow the Eternal Night and Blood Reckoning pattern in all three books. Full stops and commas carry most sentences, colons for lists and direct explanations, semicolons rare, comma splices become two sentences.
+  6. **Ellipsis:** three full stops everywhere (Moonfall's single-character ellipses convert).
+  7. **BR headers:** keep the countdown headers, standardised to one form (for example "Hour 36"), with a day marker only when the day changes.
+  8. **Sovereignty in EN:** name and introduce it earlier. A suggested placement is flagged for Claire's approval before any edit.
+  9. **Still open:** lowercase "coalition" cases are decided in context, one by one, during the Coalition pass.
 
 ## Confirmed Decisions (1 December 2026, Cross-Book Consistency Pass)
 

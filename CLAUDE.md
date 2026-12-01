@@ -22,3 +22,4 @@ This repository is the single source of truth for continuity across The Bloodrif
 - Headings in title case.
 - Word standards (D-032): "while", "learned", "leaned", "alright", "okay"; capitalise "Coalition" as the title or short form (D-028).
 - Register: informal where appropriate in all three books, with natural contractions in narration and dialogue.
+- Punctuation (D-032): follow the Eternal Night and Blood Reckoning pattern. Colons for lists and direct explanations, semicolons rare, no comma splices. Ellipses are three full stops.
