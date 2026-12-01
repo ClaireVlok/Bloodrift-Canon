@@ -14,6 +14,7 @@ None. The XBK note below was decided on 30 November 2026 (D-029, item 9); the pa
   3. **Register:** all three books use an informal register where appropriate. Moonfall's more formal register is not intended. Measured contracted share: narration MF 8%, EN 78%, BR 96%; dialogue MF 61%, EN 96%, BR 96%.
   4. **Applying the register change:** pilot two Moonfall chapters, Claire reviews the voice, then the rest in batches. Authority figures and people in power may stay formal in dialogue; decided by ear.
   5. **Punctuation:** follow the Eternal Night and Blood Reckoning pattern in all three books. Full stops and commas carry most sentences, colons for lists and direct explanations, semicolons rare, comma splices become two sentences.
+     Speech is introduced with a comma, not a colon (`Esme said, “…”`), matching EN; a bare "Then:" or name-only tag gains a speech verb. Applied in Moonfall (VS-12); Blood Reckoning still to check (BR tracker VS-08).
   6. **Ellipsis:** three full stops everywhere (Moonfall's single-character ellipses convert).
   7. **BR headers:** keep the countdown headers in one form: the time alone ("*Hour 36*", "*Day Three*", "*Six Months After the Siege*"), with no subtitles. Every chapter opens with a header; within a chapter a new header appears only when the time changes, otherwise a plain `***` break. Ch 10 counts hours to Hour 56, then days from Day Two. Ranges use "to", not "through".
   8. **Sovereignty in EN:** name and introduce it earlier. A suggested placement is flagged for Claire's approval before any edit.
