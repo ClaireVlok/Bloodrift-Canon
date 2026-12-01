@@ -20,3 +20,5 @@ This repository is the single source of truth for continuity across The Bloodrif
 - UK English.
 - No em dashes or en dashes, in manuscripts or in anything written for Claire. In manuscripts, interrupted speech uses an ellipsis.
 - Headings in title case.
+- Word standards (D-032): "while", "learned", "leaned", "alright", "okay"; capitalise "Coalition" as the title or short form (D-028).
+- Register: informal where appropriate in all three books, with natural contractions in narration and dialogue.

@@ -6,6 +6,14 @@ Every canon decision, newest first. When Claire decides something, record it her
 
 None. The XBK note below was decided on 30 November 2026 (D-029, item 9); the passages are still to be drafted for Claire's approval.
 
+## Confirmed Decisions (1 December 2026, Voice and Style)
+
+- **D-032 Voice and style standards (1 December 2026):** decided by Claire after the style and register comparison (`consistency-passes/2026-12-01-style-register-comparison.md`). Tracked in the Bloodrift Voice and Style Decisions spreadsheet. Standards only; manuscript edits are not yet applied.
+  1. **Spelling:** "while" (never "whilst"); "learned" and "leaned" (never "learnt" or "leant"); "alright" (never "all right"); "okay" (never "OK" or "ok").
+  2. **Coalition:** capitalised when it is the title or short form of the Coalition of Integrated Territories (D-028). Lowercase uses that mean something else (for example Moonfall's 2090 coalition) need a context check before any change.
+  3. **Register:** all three books use an informal register where appropriate. Moonfall's more formal register is not intended. Measured contracted share: narration MF 8%, EN 78%, BR 96%; dialogue MF 61%, EN 96%, BR 96%.
+  4. **Still open:** how to apply the Moonfall register change, which characters stay formal, colons and semicolons, the ellipsis form, BR "Hour N" headers, and naming the Sovereignty in EN.
+
 ## Confirmed Decisions (1 December 2026, Cross-Book Consistency Pass)
 
 - **D-031 Cross-book consistency pass (1 December 2026):** decided by Claire after a scan of all three manuscripts against this log and `reserved-names.md`; applied the same day in Moonfall-Revision, Eternal-Night-Revision and Blood-Reckoning-Revision (tracker rows CB-01 to CB-27).
